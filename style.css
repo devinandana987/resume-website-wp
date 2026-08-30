@@ -14,7 +14,7 @@ body {
     background-color: #ffffff;
     border: 1px solid #d9d9d9;
 }
-header {
+.header {
     background: #243447;
     color: #ffffff;
     padding: 30px;
@@ -22,32 +22,30 @@ header {
 }
 
 
-
-
-header h1 {
+.header h1 {
     margin: 0;
     font-size: 34px;
 }
 
-header p {
+.header p {
     margin: 5px 0 0 0;
 }
 
-nav {
+.nav {
     background-color: #1b2838;
     text-align: center;
     padding: 12px;
 }
 
-nav a {
+.nav a {
     color: #ffffff;
     text-decoration: none;
     margin: 0 12px;
     font-weight: bold;
 }
 
-nav a:hover,
-nav a:focus {
+.nav a:hover,
+.nav a:focus {
     text-decoration: underline;
 }
 
@@ -106,7 +104,7 @@ th {
     margin: 0;
 }
 
-footer {
+.footer {
     background-color: #243447;
     color: #ffffff;
     text-align: center;
@@ -115,7 +113,7 @@ footer {
     font-size: 14px;
 }
 
-footer p {
+.footer p {
     margin: 0;
 }
 
@@ -131,7 +129,7 @@ footer p {
         padding: 20px 10px;
     }
 
-    nav a {
+    .nav a {
         display: block;
         margin: 7px 0;
     }
